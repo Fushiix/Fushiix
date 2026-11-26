@@ -7,7 +7,7 @@ $$
 \quad
 \color{#536F7B}{\textsf{I got nothin' for you,}}
 \quad
-\color{#344B57}{\textsf{than love}}
+\color{#344B57}{\textsf{other than love}}
 $$
 
 $$
