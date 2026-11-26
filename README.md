@@ -1,16 +1,25 @@
-## Hi there 👋
+$$
+\color{#789FAA}{\textsf{Trust me,}}
+\quad
+\color{#536F7B}{\textsf{I got nothin' for you,}}
+\quad
+\color{#344B57}{\textsf{than love}}
+$$
 
-<!--
-**Fushiix/Fushiix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$$
+\color{#C2E0E4}{\textsf{I will save Fushiguro}}
+\quad
+\color{#789FAA}{\textsf{no matter how many times}}
+\quad
+\color{#536F7B}{\textsf{I have to.}}
+$$
 
-Here are some ideas to get you started:
+$$
+\color{#9FC5CE}{\textsf{一緒}}
+$$
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$$
+\color{#789FAA}{\textsf{Then let's start by saving me,}}
+\quad
+\color{#536F7B}{\textsf{Itadori.}}
+$$
