@@ -27,3 +27,7 @@ $$
 \quad
 \color{#536F7B}{\textsf{Itadori.}}
 $$
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fed5fb8-e2a6-4485-b0f3-7e7b9ca81506" width="500">
+</p>
