@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://i.pinimg.com/originals/2a/b1/b5/2ab1b562cbd322f58897233e1c24fdf6.gif" width="500">
+</p>
+
 $$
 \color{#789FAA}{\textsf{Trust me,}}
 \quad
